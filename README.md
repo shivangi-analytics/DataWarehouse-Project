@@ -38,17 +38,18 @@ The Gold Layer follows a Star Schema consisting of:
 
 ## 📊 Final Data Warehouse Results
 
-| Gold Table | Records |
-|---|---:|
-| dim_customers | 18,484 |
-| dim_products | 295 |
-| fact_sales | 60,398 |
+| **Gold Table** | **Records** |
+| -------------- | ----------: |
+| dim_customers  | 18,484      |
+| dim_products   | 295         |
+| fact_sales     | 60,398      |
 
 **💰 Sales Reconciliation Total:** 29,355,721
 
 ## 📁 Project Documentation
 
-Architecture and data model diagrams are available in the `docs/architecture` folder.
+- **Project Execution Plan:** https://app.notion.com/p/SQL-Data-Warehouse-Project-3fa9043e648380daac1edc61fcd99ae0?source=copy_link
+- **Architecture and Data Model Diagrams:** Available in the `docs/architecture` folder.
 
 ## 👩‍💻 Author
 
