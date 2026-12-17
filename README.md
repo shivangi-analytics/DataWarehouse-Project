@@ -49,7 +49,8 @@ The Gold Layer follows a Star Schema consisting of:
 ## 📁 Project Documentation
 
 - **Project Execution Plan:** https://app.notion.com/p/SQL-Data-Warehouse-Project-3fa9043e648380daac1edc61fcd99ae0?source=copy_link
-- **Architecture and Data Model Diagrams:** Available in the `docs/architecture` folder.
+- **Final Project Documentation:** [View Documentation](docs/SQL_Data_Warehouse_Project_Documentation.pdf)
+- **Architecture & Data Model Diagrams:** [View Diagrams](architecture/)
 
 ## 👩‍💻 Author
 
