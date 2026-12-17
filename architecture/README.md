@@ -1,11 +1,18 @@
-Data Warehouse Architecture & Design This folder contains the key diagrams created for the Data Warehouse project.
+# Data Warehouse Architecture & Design
 
-Diagrams Included
+This folder contains the key diagrams developed as part of the SQL Data Warehouse Project. These diagrams illustrate the overall data warehouse architecture, source system integration, and dimensional data model.
 
-1.Data Warehouse Architecture Diagram Shows the overall Bronze, Silver, and Gold layer architecture.
+## 📊 Diagrams Included
 
-2.DWH Integration Diagram Shows how CRM and ERP source data is integrated into the Data Warehouse.
+### 1. Data Warehouse Architecture Diagram
+Illustrates the end-to-end Data Warehouse architecture, including the Bronze, Silver, and Gold layers and the flow of data through each layer.
 
-3.Gold Layer – Star Schema Data Model Shows the relationship between the fact table and dimension tables.
+### 2. Data Warehouse Integration Diagram
+Demonstrates how data from CRM and ERP source systems is integrated into the Data Warehouse.
 
-These diagrams provide a visual understanding of the project architecture, data integration, and dimensional data model.
+### 3. Gold Layer – Star Schema Data Model
+Presents the Gold layer dimensional model, showing the relationships between the `fact_sales` table and the `dim_customers` and `dim_products` dimension tables.
+
+## 🎯 Purpose
+
+These diagrams provide a clear visual representation of the project's architecture, data integration process, and dimensional data model, making the overall design and workflow easier to understand.
