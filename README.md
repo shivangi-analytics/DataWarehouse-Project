@@ -17,7 +17,7 @@ The project follows a three-layer Data Warehouse architecture:
 - Microsoft SQL Server
 - SQL
 - Draw.io
-- GitHub
+- Notion
 
 ## ⭐ Data Model
 
